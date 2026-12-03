@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#04060d">
+<meta name="description" content="Fluxo Digital: criação de sites, marketing digital, design gráfico, edição de vídeos, inteligência artificial e cursos online. Sua empresa conectada ao futuro.">
+<title>Fluxo Digital | Sites, marketing e cursos para o seu negócio</title>
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader" role="status" aria-live="polite">
+  <div class="ring big"><img src="logo.png" alt="Fluxo Digital"></div>
+  <div class="bar"><i id="fill"></i></div><b id="pct">0%</b>
+</div>
+<div class="led" aria-hidden="true"></div>
+<div id="prog" aria-hidden="true"></div>
+
+<header class="top">
+  <a class="brand" href="#inicio"><span class="ring sm"><img src="logo.png" alt=""></span><b>FLUXO DIGITAL</b></a>
+  <nav><a href="#servicos">Serviços</a><a href="#modelos">Modelos</a><a href="#cursos">Cursos</a><a href="#como">Como funciona</a><a href="#contato">Contato</a></nav>
+  <a class="btn mini" href="#modelos">Pedir site</a>
+</header>
+
+<main>
+  <section id="inicio" class="hero reveal">
+    <img class="capa" src="capa.jpg" alt="Fluxo Digital: sua empresa mais forte no mundo digital">
+    <h1>Sua empresa merece uma <span>presença digital profissional</span></h1>
+    <p>Criamos sites modernos, personalizados e estratégicos para valorizar o seu negócio, apresentar seus serviços e facilitar o contato com seus clientes.</p>
+    <div class="acoes"><a class="btn" href="#modelos">Escolher meu site</a><a class="btn ghost" href="#cursos">Ver cursos</a></div>
+    <div class="selos"><span>🌐 Site moderno</span><span>📱 Design responsivo</span><span>💬 Contato direto</span><span>📈 Mais clientes</span></div>
+  </section>
+
+  <section id="servicos" class="reveal">
+    <h2>Nossos serviços</h2><p class="sub">Tudo o que o seu negócio precisa para crescer na internet.</p>
+    <div class="servs">
+      <article><i>🌐</i><h3>Criação de sites</h3><p>Sites rápidos e bonitos para lojas, clínicas, restaurantes, serviços e muito mais.</p></article>
+      <article><i>📱</i><h3>Design responsivo</h3><p>Seu site perfeito no celular, no tablet e no computador.</p></article>
+      <article><i>💬</i><h3>Contato direto</h3><p>Botões de WhatsApp para o cliente chamar e pedir em um toque.</p></article>
+      <article><i>📈</i><h3>Mais clientes</h3><p>Apareça no Google e transforme visitas em vendas.</p></article>
+      <article><i>📣</i><h3>Marketing digital</h3><p>Estratégia, redes sociais e anúncios para o seu negócio ser visto.</p></article>
+      <article><i>🤖</i><h3>Inteligência artificial</h3><p>Use IA para criar conteúdo, atender e ganhar tempo.</p></article>
+      <article><i>🎨</i><h3>Design gráfico</h3><p>Logos, identidade visual e artes para redes sociais.</p></article>
+      <article><i>🎬</i><h3>Edição de vídeos</h3><p>Vídeos e reels com acabamento profissional.</p></article>
+    </div>
+  </section>
+
+  <section class="vitrine reveal">
+    <img src="vitrine.jpg" alt="Exemplo de site de barbearia no notebook e no celular" loading="lazy">
+    <div>
+      <h2>Do jeito do seu negócio</h2>
+      <p class="sub">Cada site é feito com a sua cara: cores, fotos, serviços e botão de agendamento ou pedido.</p>
+      <ul class="lista"><li>Layout moderno e profissional</li><li>Funciona em qualquer tela</li><li>Botões de WhatsApp e Instagram</li><li>Localização e horário de atendimento</li></ul>
+      <a class="btn" href="#modelos">Montar meu pedido</a>
+    </div>
+  </section>
+
+  <section id="modelos" class="reveal">
+    <h2>Modelos de sites</h2>
+    <p class="sub">Pesquise o seu tipo de negócio. Não achou? Digite que fazemos sob medida.</p>
+    <div class="search"><input id="q" type="search" placeholder="Pesquisar: sorveteria, barbearia, clínica..." aria-label="Pesquisar modelos" autocomplete="off"></div>
+    <div id="grid" class="grid"></div>
+  </section>
+
+  <section id="config" class="reveal">
+    <h2>Monte seu pedido</h2>
+    <p class="sub" id="escolhido">Escolha um modelo acima para continuar.</p>
+    <div id="form" hidden>
+      <label class="f">Nome do negócio <input id="nome" type="text" placeholder="Ex: Sorveteria Gelato" maxlength="60"></label>
+      <h3>Terá catálogo de produtos?</h3><div class="chips" id="cat"></div>
+      <div id="qtdBox"><h3>Quantos produtos, mais ou menos?</h3><div class="chips" id="qtd"></div></div>
+      <h3>Extras do site</h3><div class="chips" id="ext"></div>
+      <h3>Cor preferida</h3><div class="pal" id="pal"></div>
+      <label class="f">Observações (opcional) <textarea id="obs" rows="3" placeholder="Estilo, referências, textos..."></textarea></label>
+      <div class="calc" id="calc"></div>
+      <button class="btn big" id="pedir" type="button">Fazer pedido no WhatsApp</button>
+    </div>
+  </section>
+
+  <section id="cursos" class="reveal">
+    <h2>Catálogo de cursos</h2>
+    <p class="sub">Aprenda, evolua e conquiste novas oportunidades. Mais de <b id="nCursos">64</b> cursos em <b id="nCats">16</b> áreas.</p>
+    <div class="cats" id="cCats"></div>
+    <div class="filtros">
+      <input id="cq" type="search" placeholder="Buscar curso" aria-label="Buscar curso" autocomplete="off">
+      <select id="cCat" aria-label="Categoria"></select>
+      <select id="cNivel" aria-label="Nível"><option value="-1">Todos os níveis</option><option value="0">Iniciante</option><option value="1">Intermediário</option><option value="2">Avançado</option></select>
+      <select id="cOrd" aria-label="Ordenar"><option value="0">Relevância</option><option value="1">Menor preço</option><option value="2">Maior preço</option><option value="3">A a Z</option></select>
+    </div>
+    <p class="cont" id="cCont" aria-live="polite"></p>
+    <div class="cgrade" id="cLista"></div>
+    <div class="mais"><button class="btn ghost" id="cMais" type="button">Ver mais cursos</button></div>
+  </section>
+
+  <section id="como" class="reveal">
+    <h2>Como funciona</h2><p class="sub">Simples, rápido e sem complicação.</p>
+    <div class="steps">
+      <div><em>01</em><h3>Escolha o tipo</h3><p>Selecione o modelo de site do seu negócio.</p></div>
+      <div><em>02</em><h3>Monte o pedido</h3><p>Catálogo, extras e cores. O valor aparece na calculadora.</p></div>
+      <div><em>03</em><h3>Pague 30% de entrada</h3><p>Com a entrada paga, o seu site começa a ser feito.</p></div>
+      <div><em>04</em><h3>Receba e publique</h3><p>Você aprova e o restante é pago na entrega.</p></div>
+    </div>
+  </section>
+
+  <section id="faq" class="reveal">
+    <h2>Dúvidas frequentes</h2>
+    <details><summary>Quanto custa um site?</summary><p>Sites pequenos ficam de R$ 400 a R$ 500, médios de R$ 500 a R$ 800 e grandes de R$ 800 a R$ 1.200. A calculadora do pedido mostra o valor do seu.</p></details>
+    <details><summary>Como funciona o pagamento?</summary><p>Você paga 30% de entrada para o site começar e o restante na entrega.</p></details>
+    <details><summary>Preciso ter as fotos e textos prontos?</summary><p>Ajuda bastante, mas conversamos pelo WhatsApp e orientamos o que enviar.</p></details>
+    <details><summary>Os cursos são online?</summary><p>Sim. Você compra, recebe o acesso e estuda no seu ritmo, pelo celular ou computador.</p></details>
+  </section>
+
+  <section id="contato" class="final reveal">
+    <div class="ring big"><img src="logo.png" alt="Fluxo Digital"></div>
+    <h2>Transforme sua presença na internet</h2>
+    <p>Entre em contato e solicite uma demonstração.</p>
+    <div class="acoes"><a class="btn" data-zap href="#" target="_blank" rel="noopener">WhatsApp</a><a class="btn ghost" href="https://instagram.com/fluxodigital" target="_blank" rel="noopener">@fluxodigital</a></div>
+  </section>
+</main>
+
+<footer><p><b>FLUXO DIGITAL</b> · Seu sucesso é a nossa missão</p><p class="mut">© <span id="ano"></span> Fluxo Digital. Todos os direitos reservados.</p></footer>
+<a class="btn zap" data-zap href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">💬 WhatsApp</a>
+<script src="script.js"></script>
+</body>
+</html>
